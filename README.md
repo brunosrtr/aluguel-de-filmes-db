@@ -2,6 +2,7 @@
 Trabalho Final — Disciplina de Banco de Dados
 
 Curso: Desenvolvimento de Sistemas
+
 Alunos: Bruno Sartori e Symon Cazarotto
 
 ## 📌 Descrição Geral do Projeto
